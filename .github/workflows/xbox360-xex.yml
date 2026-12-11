@@ -1,4 +1,4 @@
-name: Build Xbox 360 XEX and Aurora ZIP
+name: Xbox 360 XEX + Aurora package
 
 on:
   workflow_dispatch:
@@ -22,11 +22,8 @@ concurrency:
 jobs:
   build:
     name: Build native XEX and Aurora artwork package
-    runs-on: ubuntu-24.04
-    timeout-minutes: 330
-    env:
-      XSDK_TOOLCHAIN: ${{ runner.temp }}/xsdk-gcc
-      XSDK_WORK: ${{ runner.temp }}/xsdk-gcc-work
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
     steps:
       - name: Checkout project
         uses: actions/checkout@v4
