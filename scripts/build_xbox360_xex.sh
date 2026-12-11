@@ -17,7 +17,7 @@ git -C "$XSDK_SOURCE" fetch --depth 1 origin "$XSDK_COMMIT"
 git -C "$XSDK_SOURCE" checkout --detach FETCH_HEAD
 
 if [[ ! -x "$PREFIX/bin/powerpc-xsdk-elf-gcc" ]]; then
-    PREFIX="$PREFIX" WORK="$WORK" JOBS=2 "$XSDK_SOURCE/tools/toolchain/build.sh"
+    PREFIX="$PREFIX" WORK="$WORK" JOBS=2 bash "$XSDK_SOURCE/tools/toolchain/build.sh"
 fi
 
 make -C "$XSDK_SOURCE" -j2 TOOLCHAIN="$PREFIX/bin/powerpc-xsdk-elf-" \
