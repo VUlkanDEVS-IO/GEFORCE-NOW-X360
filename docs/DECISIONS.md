@@ -29,3 +29,11 @@ Só considerar integração através de interfaces públicas ou autorizadas. Nã
 **Status:** aceita.
 
 Testes de decoder, áudio, rede e UI são subsistemas independentes. Não são prova de conexão ao GeForce NOW.
+
+## ADR-006 — XSDK para gerar XEX e importar arte pelo Aurora
+
+**Status:** aceita.
+
+O libXenon continua útil como referência/probe ELF para XeLL, mas não atende sozinho ao pacote XEX desejado. O projeto passa a usar XSDK, fixado no commit `9e6de98f6b5d737bce0fecd2864edae94bdd2637`, para produzir XEX com Title ID `47464E58` e nome `GEFORCE NOW X360`.
+
+A arte será entregue no formato de importação `Aurora/User/Import/47464E58/`. O Aurora deve escanear o XEX antes de importar a arte pelo menu Assets > Import. A primeira aplicação XEX é apenas uma prévia de inicialização, vídeo e controle; streaming permanece não implementado.
