@@ -7,10 +7,10 @@ As etapas abaixo começam pendentes. Só marcar como concluída após anexar log
 - [x] Criar repositório dedicado.
 - [x] Registrar limites de compatibilidade conhecidos.
 - [x] Adicionar CI leve sem Docker.
-- [ ] Registrar a versão e origem exatas da toolchain Xenon.
+- [x] Registrar a origem e revisão fixada da toolchain Xenon.\n- [ ] Executar o bootstrap da toolchain no GitHub Actions.
 - [ ] Definir dispositivo de teste e método de coleta de logs.
 
-## Fase 1 — Probes do Xbox 360
+## Fase 1 — Probes do Xbox 360\n\n- [ ] Compilar o primeiro ELF32 PowerPC pelo workflow manual.\n- [ ] Validar o cabeçalho ELF e baixar o artefato.\n- [ ] Testar inicialização e saída de console no Xbox 360 real.
 
 - [ ] Inicialização mínima e log serial/arquivo.
 - [ ] Identificação da memória disponível para a aplicação.
