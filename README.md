@@ -33,7 +33,7 @@ Fontes oficiais e referências estão em [docs/FEASIBILITY.md](docs/FEASIBILITY.
 - `docs/FEASIBILITY.md`: compatibilidade documentada e limites conhecidos.
 - `docs/ARCHITECTURE.md`: arquitetura experimental e gates técnicos.
 - `docs/ROADMAP.md`: etapas e critérios de conclusão.
-- `docs/DECISIONS.md`: decisões técnicas registradas.
+- `docs/DECISIONS.md`: decisões técnicas registradas.\n- `app/`: prévia nativa XEX baseada em XSDK.\n- `assets/cover.svg`: arte fonte para importação no Aurora.\n- `tools/build_aurora_assets.py`: gera os PNGs em `Aurora/User/Import/<TitleID>/`.\n- `docs/AURORA-PACKAGE.md`: instruções do pacote XEX/Aurora.
 - `docs/XENON-TOOLCHAIN.md`: toolchain Xbox 360 fixada e build sem Docker.
 - `probe/`: probe mínimo de inicialização/controle para compilar como ELF32.
 - `scripts/validate_docs.py`: validação leve da estrutura documental.
