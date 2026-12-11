@@ -33,7 +33,7 @@ A existência de H.264 em plataformas suportadas **não comprova** que o Xbox 36
 
 Cada item precisa de evidência de hardware ou documentação. Uma tela de login, mockup ou teste local de vídeo não demonstra conectividade com GeForce NOW.
 
-## 4. Orbita como referência
+## 4. Plataforma de desenvolvimento do Xbox 360\n\nO caminho homebrew documentado pelo Free60 é a toolchain Xenon com libXenon, uma biblioteca bare-metal para o Xbox 360. O alvo é PowerPC e requer compilador próprio; um executável ARM/x86 não serve. A instalação manual é documentada e não exige Docker. A revisão e as limitações da toolchain estão em [XENON-TOOLCHAIN.md](XENON-TOOLCHAIN.md).\n\n## 5. Orbita como referência
 
 O Orbita é uma referência independente direcionada ao Xbox 360 e ao Xbox Cloud Gaming. Ele pode ajudar a estudar organização de projeto, toolchain Xenon, controle, interface e empacotamento para o console. Não é uma implementação GeForce NOW.
 
@@ -42,7 +42,7 @@ O Orbita é uma referência independente direcionada ao Xbox 360 e ao Xbox Cloud
 
 Não presumir compatibilidade de autenticação, protocolo, catálogo ou transporte entre os serviços.
 
-## 5. Conclusão preliminar
+## 6. Conclusão preliminar
 
 **Risco técnico: alto / viabilidade ainda não demonstrada.**
 
@@ -50,7 +50,7 @@ O maior bloqueio não é criar uma interface XEX. É obter uma forma permitida e
 
 Se a NVIDIA não oferecer uma interface pública ou autorizada adequada a clientes de terceiros, não devemos tentar substituir isso por engenharia reversa de endpoints privados, reutilização de sessão, extração de tokens ou contorno de controles de acesso. Nesse cenário, será necessário encerrar a meta de cliente nativo ou reformulá-la para uma demonstração local que não se apresente como GeForce NOW.
 
-## 6. Próximo teste autorizado
+## 7. Próximo teste autorizado
 
 Antes de qualquer integração de conta ou sessão, produzir probes independentes para:
 - identificar recursos de rede disponíveis no ambiente Xenon;
