@@ -46,3 +46,7 @@ Consulte [ROADMAP.md](docs/ROADMAP.md) antes de marcar qualquer etapa como concl
 ## Aviso
 
 Projeto comunitário, experimental e não oficial. Não é afiliado, endossado ou patrocinado pela NVIDIA ou Microsoft. GeForce NOW, NVIDIA e Xbox são marcas de seus respectivos titulares.
+
+## CI
+
+A validação documental é executada automaticamente em pushes para `main`, pull requests e execução manual pelo GitHub Actions.
