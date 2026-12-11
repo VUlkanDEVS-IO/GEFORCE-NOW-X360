@@ -1,0 +1,64 @@
+name: Build Xbox 360 XEX and Aurora ZIP
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "assets/**"
+      - "tools/build_aurora_assets.py"
+      - "scripts/build_xbox360_xex.sh"
+      - "docs/AURORA-PACKAGE.md"
+      - ".github/workflows/xbox360-xex.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: xbox360-xex-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build native XEX and Aurora artwork package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    env:
+      XSDK_TOOLCHAIN: ${{ runner.temp }}/xsdk-gcc
+      XSDK_WORK: ${{ runner.temp }}/xsdk-gcc-work
+    steps:
+      - name: Checkout project
+        uses: actions/checkout@v4
+
+      - name: Restore XSDK toolchain cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ${{ runner.temp }}/xsdk-gcc
+            ${{ runner.temp }}/xsdk-gcc-work
+          key: xsdk-xenon-${{ runner.os }}-9e6de98f6b5d737bce0fecd2864edae94bdd2637
+
+      - name: Install lightweight host build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential bison flex texinfo libgmp-dev libmpfr-dev libmpc-dev curl xz-utils patch python3 python3-venv cmake ninja-build git
+
+      - name: Build XEX and Aurora package
+        run: bash scripts/build_xbox360_xex.sh
+
+      - name: Upload Aurora-ready ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: GEFORCE-NOW-X360-AURORA
+          path: dist/GEFORCE-NOW-X360-AURORA.zip
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload standalone XEX
+        uses: actions/upload-artifact@v4
+        with:
+          name: GEFORCE-NOW-X360-XEX
+          path: dist/GEFORCE-NOW-X360-AURORA/GEFORCE-NOW-X360/GEFORCE-NOW-X360.xex
+          if-no-files-found: error
+          retention-days: 30
