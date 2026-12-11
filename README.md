@@ -33,7 +33,7 @@ Fontes oficiais e referências estão em [docs/FEASIBILITY.md](docs/FEASIBILITY.
 - `docs/FEASIBILITY.md`: compatibilidade documentada e limites conhecidos.
 - `docs/ARCHITECTURE.md`: arquitetura experimental e gates técnicos.
 - `docs/ROADMAP.md`: etapas e critérios de conclusão.
-- `docs/DECISIONS.md`: decisões técnicas registradas.
+- `docs/DECISIONS.md`: decisões técnicas registradas.\n- `docs/XENON-TOOLCHAIN.md`: toolchain Xbox 360 fixada e build sem Docker.\n- `probe/`: probe mínimo de inicialização/controle para compilar como ELF32.
 - `scripts/validate_docs.py`: validação leve da estrutura documental.
 - `.github/workflows/validate.yml`: CI sem Docker.
 
