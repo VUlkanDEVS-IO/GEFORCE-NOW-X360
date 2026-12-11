@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#020505"/>
+    <stop offset="0.52" stop-color="#06130b"/>
+    <stop offset="1" stop-color="#010302"/>
+  </linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d5ff64"/>
+    <stop offset="0.55" stop-color="#79f500"/>
+    <stop offset="1" stop-color="#22a900"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop offset="0" stop-color="#48ff00" stop-opacity=".26"/>
+    <stop offset="1" stop-color="#48ff00" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#4eff00" stroke-opacity=".12" stroke-width="1"/>
+  </pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="900" height="600" fill="url(#bg)"/>
+<rect width="900" height="600" fill="url(#grid)"/>
+<ellipse cx="250" cy="265" rx="280" ry="250" fill="url(#glow)" filter="url(#soft)"/>
+<path d="M0 96H180L218 58H330M900 510H760L710 560H540" fill="none" stroke="#55e900" stroke-width="5" opacity=".7"/>
+<path d="M0 500C160 365 245 535 408 420S700 260 900 370" fill="none" stroke="#54ed00" stroke-width="3" opacity=".55"/>
+<path d="M0 525C160 390 245 560 408 445S700 285 900 395" fill="none" stroke="#b2ff43" stroke-width="1.5" opacity=".35"/>
+<g transform="translate(80 126)" fill="none" stroke="url(#neon)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M166 142H80c-35 0-62-26-62-59 0-29 20-53 49-58 10-44 50-75 96-75 39 0 73 23 88 58 9-4 19-6 30-6 37 0 67 29 67 65 0 40-31 75-72 75H166"/>
+  <path d="M165 49V112L221 80Z" fill="#8cff16" stroke="none"/>
+</g>
+<text x="450" y="174" fill="#f4fff1" font-family="Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="1">GEFORCE</text>
+<text x="450" y="242" fill="#f4fff1" font-family="Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="1">NOW <tspan fill="#86f500">X360</tspan></text>
+<rect x="450" y="270" width="365" height="4" rx="2" fill="url(#neon)"/>
+<text x="452" y="309" fill="#c7ff9a" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="3">CLOUD GAMING RESEARCH</text>
+<g transform="translate(520 355)" fill="none" stroke="#d7e4d4" stroke-width="8" opacity=".95" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M45 42C57 19 75 5 100 5h106c25 0 43 14 55 37l22 42c14 29-7 59-37 55l-40-8-40-33h-80l-40 33-40 8c-30 4-51-26-37-55z"/>
+  <path d="M82 53v48M58 77h48" stroke="#8cff16"/>
+  <circle cx="223" cy="63" r="8" fill="#8cff16" stroke="none"/>
+  <circle cx="253" cy="83" r="8" fill="#ffb52e" stroke="none"/>
+  <circle cx="193" cy="83" r="8" fill="#3b9aff" stroke="none"/>
+</g>
+<text x="450" y="553" fill="#c2d2bd" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">XBOX 360  •  RGH / JTAG  •  PREVIEW BUILD</text>
+</svg>
