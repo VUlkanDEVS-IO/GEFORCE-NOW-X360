@@ -32,7 +32,8 @@ Fontes oficiais e referências estão em [docs/FEASIBILITY.md](docs/FEASIBILITY.
 
 - `docs/FEASIBILITY.md`: compatibilidade documentada e limites conhecidos.
 - `docs/ARCHITECTURE.md`: arquitetura experimental e gates técnicos.
-- `docs/ROADMAP.md`: etapas e critérios de conclusão.
+- `docs/ROADMAP.md`: etapas técnicas e critérios de conclusão.
+- `docs/BUILD-PLAN.md`: plano sequenciado das próximas builds, versões e critérios de aceite.
 - `docs/DECISIONS.md`: decisões técnicas registradas.
 - `app/`: prévia nativa XEX baseada em XSDK.
 - `assets/cover.svg`: arte fonte para importação no Aurora.
