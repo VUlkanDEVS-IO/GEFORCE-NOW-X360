@@ -33,13 +33,15 @@ Fontes oficiais e referências estão em [docs/FEASIBILITY.md](docs/FEASIBILITY.
 - `docs/FEASIBILITY.md`: compatibilidade documentada e limites conhecidos.
 - `docs/ARCHITECTURE.md`: arquitetura experimental e gates técnicos.
 - `docs/ROADMAP.md`: etapas e critérios de conclusão.
-- `docs/DECISIONS.md`: decisões técnicas registradas.\n- `docs/XENON-TOOLCHAIN.md`: toolchain Xbox 360 fixada e build sem Docker.\n- `probe/`: probe mínimo de inicialização/controle para compilar como ELF32.
+- `docs/DECISIONS.md`: decisões técnicas registradas.
+- `docs/XENON-TOOLCHAIN.md`: toolchain Xbox 360 fixada e build sem Docker.
+- `probe/`: probe mínimo de inicialização/controle para compilar como ELF32.
 - `scripts/validate_docs.py`: validação leve da estrutura documental.
 - `.github/workflows/validate.yml`: CI sem Docker.
 
 ## Desenvolvimento
 
-Toda validação inicial roda em GitHub Actions com Python padrão. A pipeline atual verifica a consistência dos documentos; **ela ainda não compila um XEX**.
+A validação documental roda em GitHub Actions com Python padrão. O workflow manual **Build Xenon probe** compila um ELF32 PowerPC de teste usando libXenon, sem Docker. Esse ELF ainda não é um XEX e não é um cliente GeForce NOW.
 
 Consulte [ROADMAP.md](docs/ROADMAP.md) antes de marcar qualquer etapa como concluída.
 
